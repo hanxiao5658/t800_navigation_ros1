@@ -2,84 +2,166 @@
 # yaw describes the desired orientation AFTER arriving at each point.
 frame_id: map
 waypoints:
-  # entrance
-  - id: wp1
-    x: 1.0
-    y: -10.40
-    yaw: 0
-
-  # waypont 2
-  - id: wp2
-    x: -10.0
-    y: -10.4
-    yaw: 0
+  # orion
+  #- id: wp0
+  #  x: 0.04
+  #  y: -0.04
+  #  yaw: -0.303
+    
+  # wp1
+  - id: skip_wp1
+    x: 10.45
+    y: -3.46
+    yaw: -1.709
   
-  # waypoint 3 
-  # empty wp introduce noting   
-  - id: wp3
-    x: -10.0
-    y: -5.44
-    yaw: 0
+  # wp2
+  - id: skip_wp2
+    x: 7.03
+    y: -15.65
+    yaw: -1.934
     
-  # waypoint 4   
-  - id: wp4
-    x: -8.150
-    y: -5.724
-    yaw: -3.123
+  # wp3
+  - id: skip_wp3
+    x: 3.86
+    y: -14.89
+    yaw: 2.843   
     
-  # waypoint 5  
-  - id: wp5
-    x: -0.580
-    y: -5.724
-    yaw: -3.123    
+  # wp3-2
+  - id: skip_wp32
+    x: -3.96
+    y: -12.75
+    yaw: 2.87 
     
-  # waypoint 6  
+  # wp4
+  - id: skip_wp4
+    x: -10.50
+    y: -10.77
+    yaw: 1.092
+  
+  
+    
+  # wp5 skip
+  - id: skip_wp5
+    x: -9.05
+    y: -6.26
+    yaw: 1.242
+    
+  # welocome
   - id: wp6
-    x: -0.7580
-    y: 3.83
-    yaw: -1.558  
+    x: -6.32
+    y: -2.87
+    yaw: -2.825 
+
+  # skip
+  - id: skip_wp7
+    x: -7.93
+    y: -2.37
+    yaw: 2.97
     
-  # waypoint 7  
-  - id: wp7
-    x: -0.929
-    y: 8.337
-    yaw: -1.558  
-   
-  # waypoint 8  
+  # p1
   - id: wp8
-    x: 9.589
-    y: 7.263
-    yaw: 3.12 
+    x: -4.62
+    y: 8.41
+    yaw: -1.95
+
+  # temp near car
+  - id: skip_wp9
+    x: -3.86
+    y: 9.84
+    yaw: 1.247
     
-  # waypoint 9  
-  - id: wp9
-    x: 12.556
-    y: 6.583
-    yaw: 3.13 
-    
-  # waypoint 10  
+  # p2
   - id: wp10
-    x: 12.157
-    y: 4.17
-    yaw: 1.587   
+    x: -0.317
+    y: 9.36
+    yaw: -3.06
     
-  # waypoint 11  
-  - id: wp11
-    x: 12.273
-    y: -3.06
-    yaw: 1.587   
+  # skip
+  - id: skip_wp11
+    x: -2.08
+    y: 0.38
+    yaw: -0.54
     
-  # waypoint 12 empty   
+  
+  # p3
   - id: wp12
-    x: 12.380
-    y: -10.447
-    yaw: -3.12 
-   
-  # waypoint 13 gohome   
+    x: -0.2
+    y: -0.11
+    yaw: 2.484
+    
+  # p4
   - id: wp13
-    x: 1.122
-    y: -10.67
-    yaw: -0.27 
+    x: 7.75
+    y: -2.42
+    yaw: 2.96
+    
+  
+  # skip
+  - id: skip_wp14
+    x: 10.16
+    y: -3.63
+    yaw: -1.60
+    
+  # p5
+  - id: wp15
+    x: 7.35
+    y: -13.07
+    yaw: 1.35   
+    
+    # skip
+  - id: skip_wp16
+    x: 6.44
+    y: -15.69
+    yaw: 2.94
+    
+    
+    # p6
+  - id: wp17
+    x: 3.66
+    y: -14.90
+    yaw: -0.28
+    
+  # p7
+  - id: wp18
+    x: -3.37
+    y: -12.88
+    yaw: -0.246
+    
+  # skip
+  - id: skip_wp19
+    x: -10.60
+    y: -10.48
+    yaw: 1.41
+    
+  # skip
+  - id: skip_wp20
+    x: -9.41
+    y: -6.30
+    yaw: 1.33
+    
+  # final
+  - id: wp21
+    x: -6.32
+    y: -2.87
+    yaw: -2.825   
+    
+    # temp near car
+  #- id: wp0
+  #  x: -3.86
+  #  y: 9.84
+  #  yaw: 1.247
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     
     
     

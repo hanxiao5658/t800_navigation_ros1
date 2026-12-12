@@ -1,0 +1,89 @@
+# Absolute waypoints in Gazebo world (x, y in meters; yaw in radians).
+# yaw describes the desired orientation AFTER arriving at each point.
+frame_id: map
+waypoints:
+  # orion
+  #- id: wp0
+  #  x: 0.04
+  #  y: -0.04
+  #  yaw: -0.303
+    
+  # wp1
+  - id: wp1
+    x: 10.45
+    y: -3.46
+    yaw: -1.709
+  
+  # wp2
+  - id: wp2
+    x: 7.03
+    y: -15.65
+    yaw: -1.934
+    
+  # wp3
+  - id: wp3
+    x: 3.86
+    y: -14.89
+    yaw: 2.843   
+    
+  # wp4
+  - id: wp4
+    x: -10.50
+    y: -10.77
+    yaw: 1.092
+    
+  # wp5
+  - id: wp5
+    x: -7.21
+    y: 0.06
+    yaw: 1.209
+    
+  # wp6
+  - id: wp6
+    x: -4.48
+    y: 9.71
+    yaw: -0.304 
+
+  # wp7
+  - id: wp7
+    x: -0.25
+    y: 8.35
+    yaw: -1.699
+    
+  # wp8
+  - id: wp8
+    x: -1.56
+    y: 0.80
+    yaw: -0.412
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
